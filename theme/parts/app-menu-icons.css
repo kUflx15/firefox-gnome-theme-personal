@@ -1,0 +1,93 @@
+/*
+ * Restore icons removed from Firefox's main application menu.
+ *
+ * Adapted from:
+ * https://github.com/MrOtherGuy/firefox-csshacks/blob/master/chrome/iconized_main_menu.css
+ * The original implementation is used by WaveFox and is available under
+ * the Mozilla Public License 2.0. See LICENSES/MPL-2.0.txt.
+ *
+ * This adaptation uses this theme's GNOME/Yaru symbolic icon variables.
+ */
+
+/* Keep main-menu icons visible, correctly colored, and spaced like GTK menus. */
+:where(#appMenu-mainView) > .panel-subview-body > .subviewbutton > .toolbarbutton-icon {
+	fill: currentColor !important;
+	-moz-context-properties: fill;
+	margin-inline: 0 8px !important;
+	width: 16px !important;
+	height: 16px !important;
+}
+
+/* Profiles and window creation */
+#appMenu-empty-profiles-button {
+	list-style-image: var(--gnome-icon-avatar-default-symbolic) !important;
+}
+#appMenu-new-tab-button2 {
+	list-style-image: var(--gnome-icon-tab-new-symbolic) !important;
+}
+#appMenu-new-window-button2 {
+	list-style-image: var(--gnome-icon-window-new-symbolic) !important;
+}
+#appMenu-new-private-window-button2 {
+	list-style-image: var(--gnome-icon-eye-not-looking-symbolic) !important;
+}
+
+/* Library and account tools */
+#appMenu-bookmarks-button {
+	list-style-image: var(--gnome-icon-starred-symbolic) !important;
+}
+#appMenu-history-button {
+	list-style-image: var(--gnome-icon-preferences-system-time-symbolic) !important;
+}
+#appMenu-downloads-button {
+	list-style-image: var(--gnome-icon-folder-download-symbolic) !important;
+}
+#appMenu-passwords-button {
+	list-style-image: var(--gnome-icon-dialog-password-symbolic) !important;
+}
+#appMenu-extensions-themes-button {
+	list-style-image: var(--gnome-icon-application-x-addon-symbolic) !important;
+}
+
+/* Page actions */
+#appMenu-print-button2 {
+	list-style-image: var(--gnome-icon-printer-symbolic) !important;
+}
+#appMenu-save-file-button2 {
+	list-style-image: var(--gnome-icon-document-save-symbolic) !important;
+}
+#appMenu-translate-button {
+	list-style-image: var(--gnome-icon-preferences-desktop-locale-symbolic) !important;
+}
+#appMenu-find-button2 {
+	list-style-image: var(--gnome-icon-edit-find-symbolic) !important;
+}
+
+/* Preferences, tools, help, and quit */
+#appMenu-settings-button {
+	list-style-image: var(--gnome-icon-settings-symbolic) !important;
+}
+#appMenu-more-button2 {
+	list-style-image: var(--gnome-icon-applications-engineering-symbolic) !important;
+}
+#appMenu-report-broken-site-button {
+	list-style-image: var(--gnome-icon-shield-warning-symbolic) !important;
+}
+#appMenu-help-button2 {
+	list-style-image: var(--gnome-icon-info-outline-symbolic) !important;
+}
+#appMenu-quit-button2 {
+	list-style-image: var(--gnome-icon-window-close-symbolic) !important;
+}
+
+/* Zoom is a grouped control rather than a regular menu item. */
+#appMenu-zoom-controls::before {
+	content: var(--gnome-icon-view-fullscreen-symbolic);
+	display: flex;
+	flex: 0 0 16px;
+	width: 16px;
+	height: 16px;
+	margin-inline-end: 8px;
+	fill: currentColor;
+	-moz-context-properties: fill;
+}
