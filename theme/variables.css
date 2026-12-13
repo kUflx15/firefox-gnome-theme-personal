@@ -2,6 +2,7 @@
 	--gnome-toolbar-padding: 6px;
 	--gnome-toolbar-spacing: 6px;
 	--gnome-button-radius: 6px;
+	--gnome-tab-radius: 8px; /* Slightly softer tabs, independent of button geometry */
 	--gnome-button-size: 32px;
 	--gnome-entry-radius: var(--gnome-button-radius);
 	--gnome-entry-height: var(--gnome-button-size);
