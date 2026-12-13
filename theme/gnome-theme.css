@@ -21,7 +21,7 @@
 @import "parts/entries.css";
 @import "parts/controls.css";
 @import "parts/icons.css";
-@import "parts/app-menu-icons.css" screen and (not -moz-pref("gnomeTheme.noThemedIcons"));
+@import "parts/app-menu-icons.css";
 
 @import "parts/popups.css";
 @import "parts/popups-contents.css";
