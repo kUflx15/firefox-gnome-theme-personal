@@ -10,6 +10,7 @@
  */
 
 /* Keep main-menu icons visible, correctly colored, and spaced like GTK menus. */
+@media not -moz-pref("gnomeTheme.noThemedIcons") {
 :where(#appMenu-mainView) > .panel-subview-body > .subviewbutton > .toolbarbutton-icon {
 	fill: currentColor !important;
 	-moz-context-properties: fill;
@@ -90,4 +91,5 @@
 	margin-inline-end: 8px;
 	fill: currentColor;
 	-moz-context-properties: fill;
+}
 }
