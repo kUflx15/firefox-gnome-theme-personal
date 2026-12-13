@@ -13,6 +13,7 @@
 /* Use system theme icons instead of Adwaita icons included by theme */
 :root {
 	--gnome-icon-application-x-addon-symbolic: url("moz-icon://stock/application-x-addon-symbolic?size=dialog") !important;
+	--gnome-icon-avatar-default-symbolic: url("moz-icon://stock/avatar-default-symbolic?size=dialog") !important;
 	--gnome-icon-applications-engineering-symbolic: url("moz-icon://stock/applications-engineering-symbolic?size=dialog") !important;
 	--gnome-icon-edit-copy-symbolic: url("moz-icon://stock/edit-copy-symbolic?size=dialog") !important;
 	--gnome-icon-edit-cut-symbolic: url("moz-icon://stock/edit-cut-symbolic?size=dialog") !important;
@@ -79,6 +80,7 @@
 #nav-bar-overflow-button .toolbarbutton-icon,
 #context-back .menu-icon,
 #context-forward .menu-icon,
+:where(#appMenu-mainView) > .panel-subview-body > .subviewbutton > .toolbarbutton-icon,
 #appMenu-zoom-controls .toolbarbutton-icon,
 #unified-extensions-button .toolbarbutton-icon,
 #identity-icon {
