@@ -2,7 +2,8 @@
 	--gnome-toolbar-padding: 6px;
 	--gnome-toolbar-spacing: 6px;
 	--gnome-button-radius: 6px;
-	--gnome-tab-radius: 8px; /* Slightly softer tabs, independent of button geometry */
+	--gnome-tab-radius: 9px; /* Match the Libadwaita/Yaru Files tab corner */
+	--gnome-tab-height: 34px; /* Match the Files tab's measured height */
 	--gnome-button-size: 32px;
 	--gnome-entry-radius: var(--gnome-button-radius);
 	--gnome-entry-height: var(--gnome-button-size);
