@@ -210,6 +210,10 @@ Optional features can be enabled by creating new `boolean` preferences in `about
 
 ### Features
 
+- **Main menu icons**
+
+	Restore symbolic icons in Firefox's application menu. Uses this theme's GNOME/Yaru icon set and follows the `gnomeTheme.systemIcons` preference when enabled.
+
 - **Hide single tab** `gnomeTheme.hideSingleTab`
 
 	Hide the tab bar when only one tab is open.
@@ -348,6 +352,9 @@ Feel free to use any parts of my code to develop your own themes, I don't force
 any specific license on your code.
 
 ## Credits
+
+The application-menu icon restoration in `theme/parts/app-menu-icons.css` is adapted from [MrOtherGuy's firefox-csshacks](https://github.com/MrOtherGuy/firefox-csshacks), also used by [WaveFox](https://github.com/QNetITQ/WaveFox). That file is licensed under MPL-2.0; see `LICENSES/MPL-2.0.txt`. Its icon mappings have been adapted to this theme's GNOME/Yaru symbolic icons.
+
 Developed by **[Rafael Mardojai CM](https://github.com/rafaelmardojai)** and [contributors](https://github.com/rafaelmardojai/firefox-gnome-theme/graphs/contributors). Based on **[Luna Kurame](https://github.com/lunakurame/firefox-gnome-theme)**'s original work.
 
 ## Donate
