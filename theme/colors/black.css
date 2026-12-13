@@ -6,9 +6,7 @@
  * override them. */
 @media (prefers-color-scheme: dark) {	
 	:root {
-		/* Accent */
-		--gnome-accent-bg: #1161CB;
-		--gnome-accent: #1161CB;
+		/* Inherit the user's system accent, as in the regular light/dark themes. */
 
 		--gnome-toolbar-star-button: var(--gnome-palette-yellow-1);
 
