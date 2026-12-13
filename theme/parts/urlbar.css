@@ -98,12 +98,16 @@ toolbarspring {
 .urlbarView {
 	background: var(--gnome-menu-background) !important;
 	color: var(--gnome-window-color) !important;
-	position: absolute !important;
-	inset-inline: 0 !important;
-	width: auto !important;
-	box-sizing: border-box !important;
-	margin: 6px 0 0 !important;
+
+	/* Firefox 162 positions this as an anchored popover in the top layer.
+	 * Keep its native position: fixed, position-anchor, position-area,
+	 * inset-inline and width rules. Only tune its surface and spacing. */
+	--urlbarview-margin-inline: var(--gnome-menu-padding, 6px) !important;
+	margin-block-start: 6px !important;
+	margin-block-end: 0 !important;
 	padding: 0 !important;
+	box-sizing: border-box !important;
+
 	box-shadow: var(--gnome-menu-shadow) !important;
 	border: 1px solid var(--gnome-menu-separator-color) !important;
 	border-radius: var(--gnome-popover-radius) !important;
