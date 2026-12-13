@@ -20,6 +20,7 @@
 }
 
 /* Profiles and window creation */
+#appMenu-create-profile-button,
 #appMenu-empty-profiles-button {
 	list-style-image: var(--gnome-icon-contact-new-symbolic) !important;
 }
