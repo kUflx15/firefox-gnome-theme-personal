@@ -119,6 +119,22 @@ toolbarspring {
 	gap: 2px;
 }
 
+.urlbarView-body-outer {
+	background: var(--gnome-menu-background) !important;
+	overflow-x: auto;
+	padding: var(--gnome-menu-padding) calc(var(--gnome-menu-padding) + 2px) !important;
+	border-radius: var(--gnome-popover-radius) !important;
+}
+
+/* Older Firefox builds retain the body wrapper, which already owns padding. */
+.urlbarView-body-outer .urlbarView-results {
+	padding: 0 !important;
+}
+
+.urlbarView-body-inner {
+	border: 0 !important;
+}
+
 .urlbarView-row {
 	/* GNOME list rows are inset and rounded, like menu items */
 	border-radius: var(--gnome-button-radius) !important;
