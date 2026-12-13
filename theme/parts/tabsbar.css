@@ -76,7 +76,7 @@
 		&, arrowscrollbox {
 			height: auto !important;
 			min-height: auto !important;
-			--tab-min-height: var(--gnome-button-size) !important;
+			--tab-min-height: var(--gnome-tab-height) !important;
 		}
 	}
 
