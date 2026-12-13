@@ -38,6 +38,22 @@
 	list-style-image: var(--gnome-icon-tab-group-symbolic) !important;
 }
 
+/*
+ * Firefox's tab-groups app-menu item has no .toolbarbutton-icon child,
+ * so list-style-image alone cannot render its icon. Use a generated image,
+ * as we do for the grouped Zoom controls below.
+ */
+#appMenu-tab-groups-button::before {
+	content: var(--gnome-icon-tab-group-symbolic);
+	display: flex;
+	flex: 0 0 16px;
+	width: 16px;
+	height: 16px;
+	margin-inline-end: 8px;
+	fill: currentColor;
+	-moz-context-properties: fill;
+}
+
 /* Library and account tools */
 #appMenu-bookmarks-button {
 	list-style-image: var(--gnome-icon-starred-symbolic) !important;
