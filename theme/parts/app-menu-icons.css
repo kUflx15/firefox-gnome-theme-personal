@@ -21,7 +21,7 @@
 
 /* Profiles and window creation */
 #appMenu-empty-profiles-button {
-	list-style-image: var(--gnome-icon-avatar-default-symbolic) !important;
+	list-style-image: var(--gnome-icon-contact-new-symbolic) !important;
 }
 #appMenu-new-tab-button2 {
 	list-style-image: var(--gnome-icon-tab-new-symbolic) !important;
@@ -31,6 +31,10 @@
 }
 #appMenu-new-private-window-button2 {
 	list-style-image: var(--gnome-icon-eye-not-looking-symbolic) !important;
+}
+
+#appMenu-tab-groups-button {
+	list-style-image: var(--gnome-icon-tab-group-symbolic) !important;
 }
 
 /* Library and account tools */
