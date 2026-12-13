@@ -8,9 +8,9 @@
 
 <br>
 
-**A GNOME theme for Firefox**
+**A Yaru-inspired GNOME theme for Firefox**
 
-This theme follows latest GNOME Adwaita style.
+This experimental fork retains the original GNOME integration while adopting Yaru's more compact geometry, neutral light/dark surfaces, and flatter component styling. Accent-dependent states continue to use the user's system accent color rather than hard-coding Ubuntu orange.
 
 > [!WARNING]
 > ### Disclaimer:
@@ -30,7 +30,7 @@ Matrix room: [#firefox-gnome-theme:matrix.org](https://matrix.to/#/#firefox-gnom
 
 ### Firefox versions support
 
-The `master` branch of this repo supports the current Firefox stable release `157`.
+The `demo/yaru-inspired-firefox-162` branch is an experimental visual and compatibility demo targeting Firefox 162. It has not yet been runtime-tested in Firefox or LibreWolf.
 
 Theme versions compatible with older Firefox releases are preserved as git tags.
 
