@@ -34,25 +34,16 @@
 	list-style-image: var(--gnome-icon-eye-not-looking-symbolic) !important;
 }
 
-#appMenu-tab-groups-button {
-	list-style-image: var(--gnome-icon-tab-group-symbolic) !important;
-}
-
 /*
- * Firefox's tab-groups app-menu item has no .toolbarbutton-icon child,
- * so list-style-image alone cannot render its icon. Use a generated image,
- * as we do for the grouped Zoom controls below.
+ * Use Firefox's packaged tabs.svg, as in firefox-csshacks' iconized_main_menu.
+ * The tab-groups row has no .toolbarbutton-icon child; XUL's list-style-image
+ * is the supported way to provide its icon.
  */
-#appMenu-tab-groups-button::before {
-	content: var(--gnome-icon-tab-group-symbolic);
-	display: flex;
-	flex: 0 0 16px;
-	width: 16px;
-	height: 16px;
-	margin-inline-end: 8px;
+#appMenu-tab-groups-button {
+	list-style-image: url("chrome://browser/skin/tabs.svg") !important;
+	-moz-context-properties: fill, fill-opacity;
 	fill: currentColor;
 	fill-opacity: 1;
-	-moz-context-properties: fill, fill-opacity;
 }
 
 /* Library and account tools */
