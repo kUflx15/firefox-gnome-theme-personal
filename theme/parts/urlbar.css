@@ -100,7 +100,8 @@ toolbarspring {
 	color: var(--gnome-window-color) !important;
 	position: absolute !important;
 	inset-inline: 0 !important;
-	width: 100% !important;
+	width: auto !important;
+	box-sizing: border-box !important;
 	margin: 6px 0 0 !important;
 	padding: 0 !important;
 	box-shadow: var(--gnome-menu-shadow) !important;
