@@ -150,7 +150,9 @@ toolbarspring {
 }
 
 .urlbarView-row {
-	/* GNOME list rows are inset and rounded, like menu items */
+	/* GNOME list rows are inset and rounded, like menu items.
+	 * Keep the row's hover surface a little inside the popup edge. */
+	margin-inline: 2px !important;
 	border-radius: var(--gnome-button-radius) !important;
 
 	&[selected] {
