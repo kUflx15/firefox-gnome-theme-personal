@@ -24,7 +24,30 @@ This experimental fork retains the original GNOME integration while adopting Yar
 >
 > If you are a software distribution maintainer, please do not ship these changes by default to your users unless you make it extremely clear that they are using a modified version of the Firefox UI.
 
-![Screenshot of the theme](screenshot.png)
+## Screenshots
+
+![Firefox with the Yaru-inspired theme, showing the browser window and DuckDuckGo home page](docs/screenshots/browser-window.webp)
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/context-menu.webp" alt="Firefox page context menu" width="220" />
+        <br />
+        <sub>Page context menu</sub>
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/application-menu.webp" alt="Firefox application menu" width="220" />
+        <br />
+        <sub>Application menu</sub>
+      </td>
+    </tr>
+  </table>
+</div>
+
+### Address bar suggestions
+
+![Firefox address bar showing search suggestions](docs/screenshots/address-bar-suggestions.webp)
 
 ## Description
 
