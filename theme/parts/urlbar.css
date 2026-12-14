@@ -8,7 +8,7 @@
 	--urlbarview-row-gutter: 2px !important;
 	--urlbarview-results-padding: 0px !important;
 	/* Keep popup margins and the derived Firefox joint-background outsets in the same scope. */
-	--urlbarview-margin-inline: var(--gnome-menu-padding, 6px) !important;
+	--urlbarview-margin-inline: 4px !important; /* Slightly widen the popup toward the URL field edges. */
 	--urlbarview-row-padding-block: 4px !important;
 	--urlbarview-row-min-height: var(--gnome-button-size) !important;
 	--urlbarview-border-radius: var(--gnome-button-radius) !important;
