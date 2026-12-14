@@ -11,6 +11,7 @@
 **A Yaru-inspired GNOME theme for Firefox**
 
 This experimental fork retains the original GNOME integration while adopting Yaru's more compact geometry, neutral light/dark surfaces, and flatter component styling. Accent-dependent states continue to use the user's system accent color rather than hard-coding Ubuntu orange.
+
 > [!WARNING]
 > **Personal, experimental, vibe-coded branch.** `demo/yaru-inspired-firefox-162` is an informal, AI-assisted visual experiment for personal use. It is not an official Yaru theme or a supported upstream release, and it has not received systematic testing or review. The repository owner may or may not make further fixes; there is no maintenance or compatibility guarantee.
 >
