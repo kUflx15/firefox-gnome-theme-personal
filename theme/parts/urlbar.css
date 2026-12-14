@@ -8,7 +8,7 @@
 	--urlbarview-row-gutter: 2px !important;
 	--urlbarview-results-padding: 0px !important;
 	/* Keep popup margins and the derived Firefox joint-background outsets in the same scope. */
-	--urlbarview-margin-inline: 4px !important; /* Slightly widen the popup toward the URL field edges. */
+	--urlbarview-margin-inline: var(--gnome-menu-padding, 6px) !important;
 	--urlbarview-row-padding-block: 4px !important;
 	--urlbarview-row-min-height: var(--gnome-button-size) !important;
 	--urlbarview-border-radius: var(--gnome-button-radius) !important;
@@ -118,6 +118,32 @@ toolbarspring {
 	overflow: clip !important;
 }
 
+/*
+ * Cosmetic workaround for a thin edge artifact at the popup's upper corners
+ * seen in some Firefox 162/LibreWolf builds. These small surface-colored caps
+ * cover the first few pixels at each corner without changing popup geometry,
+ * anchor positioning, or the result rows.
+ */
+.urlbarView::before,
+.urlbarView::after {
+	content: "";
+	position: absolute;
+	inset-block-start: 0;
+	z-index: 3;
+	inline-size: 9px;
+	block-size: 8px;
+	background: var(--gnome-menu-background);
+	pointer-events: none;
+}
+
+.urlbarView::before {
+	inset-inline-start: 0;
+}
+
+.urlbarView::after {
+	inset-inline-end: 0;
+}
+
 .urlbarView-background {
 	display: none !important;
 }
@@ -150,9 +176,7 @@ toolbarspring {
 }
 
 .urlbarView-row {
-	/* GNOME list rows are inset and rounded, like menu items.
-	 * Keep the row's hover surface a little inside the popup edge. */
-	margin-inline: 2px !important;
+	/* GNOME list rows are inset and rounded, like menu items. */
 	border-radius: var(--gnome-button-radius) !important;
 
 	&[selected] {
