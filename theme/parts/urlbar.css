@@ -4,9 +4,9 @@
 
 :root {
 	/* Result list metrics (Firefox 156 token names) */
-	--urlbarView-row-padding-inline: var(--gnome-menu-item-inline-padding, 12px) !important;
-	--urlbarView-row-gutter: 2px !important;
-	--urlbarView-results-padding: 0px !important;
+	--urlbarview-row-padding-inline: var(--gnome-menu-item-inline-padding, 12px) !important;
+	--urlbarview-row-gutter: 2px !important;
+	--urlbarview-results-padding: 0px !important;
 	/* Keep popup margins and the derived Firefox joint-background outsets in the same scope. */
 	--urlbarview-margin-inline: var(--gnome-menu-padding, 6px) !important;
 	--urlbarview-row-padding-block: 4px !important;
@@ -121,7 +121,12 @@ toolbarspring {
 
 .urlbarView-results {
 	padding: var(--gnome-menu-padding, 6px) !important;
-	margin: 0 !important;
+	/* Firefox normally widens this box by the row gutters and offsets it
+	 * with negative inline margins. We deliberately remove those margins,
+	 * so restore a strict parent-width box to keep hover backgrounds clipped. */
+	width: 100% !important;
+	margin-inline: 0 !important;
+	box-sizing: border-box !important;
 	gap: 2px;
 }
 
