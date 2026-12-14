@@ -11,6 +11,11 @@
 **A Yaru-inspired GNOME theme for Firefox**
 
 This experimental fork retains the original GNOME integration while adopting Yaru's more compact geometry, neutral light/dark surfaces, and flatter component styling. Accent-dependent states continue to use the user's system accent color rather than hard-coding Ubuntu orange.
+> [!WARNING]
+> **Personal, experimental, vibe-coded branch.** `demo/yaru-inspired-firefox-162` is an informal, AI-assisted visual experiment for personal use. It is not an official Yaru theme or a supported upstream release, and it has not received systematic testing or review. The repository owner may or may not make further fixes; there is no maintenance or compatibility guarantee.
+>
+> See [the Yaru demo documentation](docs/YARU-PERSONAL-DEMO.md) for the design goals, implemented changes, installation notes, and known limitations.
+
 
 > [!WARNING]
 > ### Disclaimer:
@@ -30,7 +35,7 @@ Matrix room: [#firefox-gnome-theme:matrix.org](https://matrix.to/#/#firefox-gnom
 
 ### Firefox versions support
 
-The `demo/yaru-inspired-firefox-162` branch is an experimental visual and compatibility demo targeting Firefox 162. It has not yet been runtime-tested in Firefox or LibreWolf.
+The `demo/yaru-inspired-firefox-162` branch targets the Firefox 162-era browser UI. It has been tried informally in LibreWolf by the repository owner, but has no automated browser-chrome tests and is not guaranteed to work across releases. See [the Yaru demo documentation](docs/YARU-PERSONAL-DEMO.md).
 
 Theme versions compatible with older Firefox releases are preserved as git tags.
 
