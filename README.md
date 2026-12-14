@@ -13,7 +13,7 @@
 This experimental fork retains the original GNOME integration while adopting Yaru's more compact geometry, neutral light/dark surfaces, and flatter component styling. Accent-dependent states continue to use the user's system accent color rather than hard-coding Ubuntu orange.
 
 > [!WARNING]
-> **Personal, experimental, vibe-coded branch.** `demo/yaru-inspired-firefox-162` is an informal, AI-assisted visual experiment for personal use. It is not an official Yaru theme or a supported upstream release, and it has not received systematic testing or review. The repository owner may or may not make further fixes; there is no maintenance or compatibility guarantee.
+> **Personal, experimental, vibe-coded branch.** `demo/yaru-inspired-firefox-162` is an informal, AI-assisted visual experiment for personal use. It is not an official Yaru theme or a supported upstream release, and it has not received systematic testing or review. I, kUflx15, may or may not make further fixes; there is no maintenance or compatibility guarantee.
 >
 > See [the Yaru demo documentation](docs/YARU-PERSONAL-DEMO.md) for the design goals, implemented changes, installation notes, and known limitations.
 
@@ -28,159 +28,22 @@ This experimental fork retains the original GNOME integration while adopting Yar
 
 ## Description
 
-This is a bunch of CSS code to make Firefox look closer to GNOME's native apps.
+This is a bunch of CSS code to make Firefox look closer to Ubuntu's Yaru GTK Theme and integrate Firefox better with the OS.
 
 ### Getting in Touch
 
-Matrix room: [#firefox-gnome-theme:matrix.org](https://matrix.to/#/#firefox-gnome-theme:matrix.org)
+You could message me in discord: mzko_ (Don't expect quick answers, I don't use discord often anymore.)
 
 ### Firefox versions support
 
-The `demo/yaru-inspired-firefox-162` branch targets the Firefox 162-era browser UI. It has been tried informally in LibreWolf by the repository owner, but has no automated browser-chrome tests and is not guaranteed to work across releases. See [the Yaru demo documentation](docs/YARU-PERSONAL-DEMO.md).
+The `demo/yaru-inspired-firefox-162` branch targets the Firefox 162-era browser UI. It has been tried informally in LibreWolf by me, but has no automated browser-chrome tests and is not guaranteed to work across releases. See [the Yaru demo documentation](docs/YARU-PERSONAL-DEMO.md).
 
 Theme versions compatible with older Firefox releases are preserved as git tags.
 
-We also have the `beta` and `nightly` branches for fixes only applicable to the current Firefox beta and nightly versions.
-
 # Installation
 
-The most friendly way to get this theme is using the **Add Water** app.
+Download the branch as a .zip,  go to ```about:support``` and search for the Profile Directory button. Open it, create a chrome folder inside your profile folder and then unzip the archive inside. Then click the "Clear startup cache..." button. If done succesfully, Firefox should look more Yaru-y.
 
-<a href='https://flathub.org/apps/dev.qwery.AddWater'>
-    <img width='240' alt='Get it on Flathub' src='https://flathub.org/api/badge?locale=en'/>
-</a>
-
-## One command install with curl
-
-To install this theme, you can run this command, which uses *curl* to download a script that will also download the latest released version of the theme (not the master version) and run the **auto-install** script for you.
-
-> [!WARNING]
-> Always be careful when running scripts from the Internet.
-
-```sh
-curl -s -o- https://raw.githubusercontent.com/rafaelmardojai/firefox-gnome-theme/master/scripts/install-by-curl.sh | bash
-```
-
-## Installation scripts
-
-If you want to use other version of the theme than the stable one you can manually download the theme and run its install scripts.
-
-First you need to grab a fresh copy of the theme repository by cloning it with git.
-
-1. Clone this repo and enter folder:
-
-	```sh
-	git clone https://github.com/rafaelmardojai/firefox-gnome-theme.git
-	cd firefox-gnome-theme
-	```
-2. Checkout a git branch or tag if needed, otherwise use `master` and ignore this step.
-	```sh
-	git checkout beta # Set beta branch
-	git checkout v78.1 # Set v78.1 tag
-	```
-
-This theme provides two installation scripts in addition to the curled one.
-
-### Auto install script
-
-This script will look for Firefox profiles from various known locations (`~/.mozilla/firefox/`, Flatpak, Snap, etc) and install the theme in each one.
-
-You can execute it by running:
-
-```sh
-./scripts/auto-install.sh
-```
-
-### Manual install script
-
-This script will only install the theme into the profiles found in the default Firefox folder `~/.mozilla/firefox/`. The script accepts various flags to change its behavior.
-
-Here are some examples of how to use it:
-
-```sh
-./scripts/install.sh # Standard
-./scripts/install.sh -p pc8577yz.default-release # Only install in a profile named pc8577yz.default-release
-./scripts/install.sh -f ~/.var/app/org.mozilla.firefox/.mozilla/firefox # Flatpak
-./scripts/install.sh -f ~/snap/firefox/common/.mozilla/firefox #Snap
-```
-
-#### Script options
-- `-f <firefox_folder_path>` *optional*
-	- Set custom Firefox folder path, for example `~/.mozilla/icecat/`.
-	- Default: `~/.mozilla/firefox/`
-
-- `-p <profile_name>` *optional*
-	- Set custom profile name, for example `e0j6yb0p.default-nightly`.
-	- Default: All the profiles found in the firefox folder
-
-### Advanced notes
-<details>
-    <summary>Expand</summary>
-
-If you want to checkout the theme version tag matching you Firefox version you can run:
-
-```sh
-git checkout v$(firefox --version | cut -d ' ' -f 3 | cut -d '.' -f 1) # Using Firefox version
-```
-</details>
-
-## Package managers
-
-### Arch Linux
-
-1. Install the [AUR package](https://aur.archlinux.org/packages/firefox-gnome-theme) `firefox-gnome-theme` 
-2. Follow the instructions at `cat /usr/share/doc/firefox-gnome-theme/INSTALL.md`
-
-## Manual installation
-<details>
-    <summary>Expand</summary>
-
-1. Go to `about:support` in Firefox.
-
-2. Application Basics > Profile Directory > Open Directory.
-
-3. Open directory in a terminal.
-
-4. Create a `chrome` directory if it doesn't exist:
-
-    ```sh
-    mkdir -p chrome
-    cd chrome
-    ```
-
-5. Clone this repo to a subdirectory:
-
-    ```sh
-    git clone https://github.com/rafaelmardojai/firefox-gnome-theme.git
-    ```
-
-6. Create single-line user CSS files if non-existent or empty (at least one line is needed for `sed`):
-
-    ```sh
-    [[ -s userChrome.css ]] || echo >> userChrome.css
-    [[ -s userContent.css ]] || echo >> userContent.css
-    ```
-
-7. Import this theme at the beginning of the CSS files (all `@import`s must come before any existing `@namespace` declarations):
-
-    ```sh
-    sed -i '1s/^/@import "firefox-gnome-theme\/userChrome.css";\n/' userChrome.css
-    sed -i '1s/^/@import "firefox-gnome-theme\/userContent.css";\n/' userContent.css
-    ```
-
-8. Symlink preferences file:
-
-    ```sh
-    cd .. # Go back to the profile directory
-    ln -fs chrome/firefox-gnome-theme/configuration/user.js user.js
-    ```
-
-9. Restart Firefox.
-
-10. Open Firefox customization panel and move the new tab button to headerbar.
-
-11. Be happy with your new gnomish Firefox.
-</details>
 
 ## Required Firefox preferences
 We provide a **user.js** configuration file in `configuration/user.js` that enables some preferences required by this theme to work.
@@ -196,23 +59,6 @@ You should already have this file installed if you followed one of the installat
 	This preference is required to recolor the icons, otherwise you will get black icons everywhere.
 
 > For other non essential preferences checkout `configuration/user.js`.
-
-## Updating
-
-You can follow the installation script steps again to update the theme.
-
-## Uninstalling
-1. Go to your profile folder. (Go to `about:support` in Firefox > Application Basics > Profile Directory > Open Directory)
-2. Remove `chrome` folder.
-3. Remove the unwanted preferences from your `user.js` inside your profile folder. The install script append the needed prefs in that file, you can check what preferences does it append by checking `configuration/user.js` in this repo.
-
-## Enabling optional features
-Optional features can be enabled by creating new `boolean` preferences in `about:config`.
-
-1. Go to the `about:config` page
-2. Type the key of the feature you want to enable
-3. Set it as a `boolean` and click on the add button
-4. Restart Firefox
 
 ### Features
 
@@ -361,7 +207,9 @@ any specific license on your code.
 
 The application-menu icon restoration in `theme/parts/app-menu-icons.css` is adapted from [MrOtherGuy's firefox-csshacks](https://github.com/MrOtherGuy/firefox-csshacks), also used by [WaveFox](https://github.com/QNetITQ/WaveFox). That file is licensed under MPL-2.0; see `LICENSES/MPL-2.0.txt`. Its icon mappings have been adapted to this theme's GNOME/Yaru symbolic icons.
 
-Developed by **[Rafael Mardojai CM](https://github.com/rafaelmardojai)** and [contributors](https://github.com/rafaelmardojai/firefox-gnome-theme/graphs/contributors). Based on **[Luna Kurame](https://github.com/lunakurame/firefox-gnome-theme)**'s original work.
+The original GNOME Theme this was based on was developed by **[Rafael Mardojai CM](https://github.com/rafaelmardojai)** and [contributors](https://github.com/rafaelmardojai/firefox-gnome-theme/graphs/contributors). Based on **[Luna Kurame](https://github.com/lunakurame/firefox-gnome-theme)**'s original work.
 
 ## Donate
 If you want to support development, consider donating via [PayPal](https://paypal.me/RafaelMardojaiCM). Also consider donating upstream, [Firefox](https://donate.mozilla.org/) & [GNOME](https://www.gnome.org/donate/).
+
+PLEASE, Donate to them, their amazing work should be supported.
