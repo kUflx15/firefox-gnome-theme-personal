@@ -7,6 +7,8 @@
 	--urlbarView-row-padding-inline: var(--gnome-menu-item-inline-padding, 12px) !important;
 	--urlbarView-row-gutter: 2px !important;
 	--urlbarView-results-padding: 0px !important;
+	/* Keep popup margins and the derived Firefox joint-background outsets in the same scope. */
+	--urlbarview-margin-inline: var(--gnome-menu-padding, 6px) !important;
 	--urlbarview-row-padding-block: 4px !important;
 	--urlbarview-row-min-height: var(--gnome-button-size) !important;
 	--urlbarview-border-radius: var(--gnome-button-radius) !important;
@@ -102,7 +104,6 @@ toolbarspring {
 	/* Firefox 162 positions this as an anchored popover in the top layer.
 	 * Keep its native position: fixed, position-anchor, position-area,
 	 * inset-inline and width rules. Only tune its surface and spacing. */
-	--urlbarview-margin-inline: var(--gnome-menu-padding, 6px) !important;
 	margin-block-start: 6px !important;
 	margin-block-end: 0 !important;
 	padding: 0 !important;
