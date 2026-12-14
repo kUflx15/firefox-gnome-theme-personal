@@ -109,8 +109,12 @@ toolbarspring {
 	padding: 0 !important;
 	box-sizing: border-box !important;
 
-	box-shadow: var(--gnome-menu-shadow) !important;
-	border: 1px solid var(--gnome-menu-separator-color) !important;
+	/* Draw the separator inside the rounded surface instead of as an
+	 * external border stroke, which was visibly bleeding at the top corners. */
+	box-shadow:
+		inset 0 0 0 1px var(--gnome-menu-separator-color),
+		var(--gnome-menu-shadow) !important;
+	border: 1px solid transparent !important;
 	border-radius: var(--gnome-popover-radius) !important;
 	overflow: clip !important;
 }
